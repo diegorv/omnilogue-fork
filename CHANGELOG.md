@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.7] - 2026-12-22
+
+First release of the diegorv/omnilogue-fork build, based on upstream 2.2.6. macOS only.
+
+### Changed
+- In-app updates come from the fork's releases and are verified with the fork's signing key.
+
+### Security
+- Updated dependencies with known advisories, including `tokio`, `lru`, `quick-xml`, `vite`, `ws` and `cross-spawn`.
+
 ## [2.2.6] - 2026-12-15
 
 ### Changed
