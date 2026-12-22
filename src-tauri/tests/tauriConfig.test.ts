@@ -242,7 +242,7 @@ describe('Tauri Configuration Tests', () => {
         config.plugins.updater.endpoints.forEach((endpoint: string) => {
           expect(endpoint).toMatch(/^https:\/\//); // HTTPS required
           expect(endpoint).toContain('github.com');
-          expect(endpoint).toContain('jhlee0409/omnilogue');
+          expect(endpoint).toContain('diegorv/omnilogue-fork');
           expect(endpoint).toContain('latest.json');
         });
       });

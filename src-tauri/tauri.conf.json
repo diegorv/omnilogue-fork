@@ -38,10 +38,10 @@
     "updater": {
       "active": true,
       "endpoints": [
-        "https://github.com/jhlee0409/omnilogue/releases/latest/download/latest.json"
+        "https://github.com/diegorv/omnilogue-fork/releases/latest/download/latest.json"
       ],
       "dialog": false,
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDg0RUExOEVGNTlEQzFDRDMKUldUVEhOeFo3eGpxaEZGYkZYcmFKTERPdys5dXh2c1Z5ZU1uTDREZ3RyWDF1bHhSc1JOeW05MzUK"
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEU2Qjk1NUE2NTJERTM2NUIKUldSYk50NVNwbFc1NXJkeXVBOGRKNmozVUo0MXFiNWEzUmdmWHRRc0x5MGhUdUwvRTU2K0FDblUK"
     }
   },
   "bundle": {
